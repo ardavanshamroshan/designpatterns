@@ -4,14 +4,12 @@ Hands-on Python tutorials for classic **design patterns** and the **SOLID** prin
 
 ## Docs
 
-**https://ardavanshamroshan.github.io/designpatterns/**
+Moved into **System Design**:
 
-```bash
-cd docs-site
-npm install
-npm run docs:dev
-```
+**https://ardavanshamroshan.github.io/system-design/design/design-patterns**
 
+`https://ardavanshamroshan.github.io/designpatterns/` redirects there.
+This repo keeps the runnable Python lessons.
 ## Requirements
 
 - Python **≥ 3.14**

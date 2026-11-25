@@ -21,23 +21,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: docs-site/package-lock.json
-
-      - name: Install and build
-        working-directory: docs-site
-        run: |
-          npm ci
-          npm run docs:build
-
-      - name: Upload artifact
+      - name: Upload redirect site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: docs
+          path: pages
 
   deploy:
     needs: build
