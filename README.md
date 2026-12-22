@@ -16,6 +16,10 @@ uv sync
 uv run lsp
 ```
 
+## Check all five examples
+
+From the repository root, run `python3.14 -m unittest discover -s tests -v`. The [five tests](tests/test_solid.py) show what each caller can rely on, including the deliberate mismatch in the square example. The suite needs only the Python standard library.
+
 ## Why does the square fail?
 
 The [Liskov example](solid/liskov/main.py) sets a rectangle’s height to 10 and expects the width to stay fixed. Read the two output lines from `uv run lsp`.
