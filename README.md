@@ -1,15 +1,7 @@
-# Design Patterns & SOLID
+# Five SOLID principles in Python
 
-Hands-on Python tutorials for classic **design patterns** and the **SOLID** principles.
+Run one lesson per principle and explore the source folders below. For the wider context, read the [design patterns guide](https://ardavanshamroshan.github.io/system-design/design/design-patterns).
 
-## Docs
-
-Moved into **System Design**:
-
-**https://ardavanshamroshan.github.io/system-design/design/design-patterns**
-
-`https://ardavanshamroshan.github.io/designpatterns/` redirects there.
-This repo keeps the runnable Python lessons.
 ## Requirements
 
 - Python **≥ 3.14**
