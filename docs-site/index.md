@@ -4,7 +4,7 @@ layout: home
 hero:
   name: Design Patterns
   text: SOLID & classic patterns
-  tagline: Short Python lessons you can run — principles first, then the catalog.
+  tagline: I use five Python examples to show how a design decision changes what a caller can rely on.
   actions:
     - theme: brand
       text: Get started

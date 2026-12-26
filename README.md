@@ -4,7 +4,9 @@
 
 # Five SOLID principles in Python
 
-Run five short examples and compare what a caller expects with what each implementation does. For the wider context, read the [design patterns guide](https://ardavanshamroshan.github.io/system-design/design/design-patterns).
+I wrote these five runnable Python examples to show which assumptions a design makes about its callers. Try changing a rectangle’s height, then repeat the operation with a square. The difference in area makes the substitution problem visible. For the wider context, read the [design patterns guide](https://ardavanshamroshan.github.io/system-design/design/design-patterns).
+
+[معرفی فارسی](README.fa.md) · [Design Patterns](https://ardavanshamroshan.github.io/designpatterns/)
 
 ## Requirements
 
